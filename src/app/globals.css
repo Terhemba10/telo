@@ -1,0 +1,9 @@
+@import "tailwindcss";
+:root { color-scheme: light dark; --bg: #fff; --fg: #0f172a; --line: #cbd5e1; }
+@media (prefers-color-scheme: dark) { :root { --bg: #020617; --fg: #f8fafc; --line: #334155; } }
+body { background: var(--bg); color: var(--fg); font-family: system-ui, sans-serif; }
+.field { width: 100%; min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--fg); }
+.btn { min-height: 44px; padding: 8px 16px; border-radius: 10px; font-weight: 600; background: #15803d; color: #fff; }
+.btn.alt { background: transparent; color: var(--fg); border: 1px solid var(--line); }
+.btn:disabled { opacity: .5; }
+.card { border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-top: 16px; display: grid; gap: 12px; }
